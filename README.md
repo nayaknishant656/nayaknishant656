@@ -11,6 +11,8 @@ Hi, this is Nishant. I have hands-on experience in building products from scratc
 I enjoy researching and finding things out
 
 ## 📄 Research Paper (AI driven System Design Solution)
+[How OpenAI and Frontier Models Make Payments via Razorpay, NPCI, and Directly to Your Bank Account Through an Agentic System](https://github.com/nayaknishant656/AI-Agentic-Advanced-Agriculture-Ecosystem)
+<br/>
 [Agentic AI Agriculture](https://github.com/nayaknishant656/AI-Agentic-Advanced-Agriculture-Ecosystem)
 <br/>
 [LLM-Based-Intelligent-Building-Design-System](https://github.com/nayaknishant656/LLM-Based-Intelligent-Building-Design-System)
