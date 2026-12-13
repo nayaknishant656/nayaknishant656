@@ -10,7 +10,7 @@ Hi, this is Nishant. I have hands-on experience in building products from scratc
 I enjoy researching and finding things out
 
 ## 📄 Research Paper (AI driven System Design Solution)
-[Whatsapp System Design with Intuition ](https://github.com/nayaknishant656/Trying-to-Designing-Whatsapp-from-scratch-i)
+[Whatsapp System Design with Intuition ](https://github.com/nayaknishant656/Trying-to-Designing-Whatsapp-from-scratch-)
 <br/>
 <br/>
 [How OpenAI and Frontier Models Make Payments via Razorpay, NPCI, and Directly to Your Bank Account Through an Agentic System](https://github.com/nayaknishant656/AI-Agentic-Advanced-Agriculture-Ecosystem)
