@@ -9,6 +9,9 @@ Hi, this is Nishant. I have hands-on experience in building products from scratc
 I enjoy researching and finding things out
 
 
+## Check out my projects
+[Projects](https://github.com/nayaknishant656/nishant-projects)
+
 
 ## 📄 Research Paper (AI driven System Design Solution)
 [Whatsapp System Design with Intuition ](https://github.com/nayaknishant656/Trying-to-Designing-Whatsapp-from-scratch-)
