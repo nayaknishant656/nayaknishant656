@@ -10,7 +10,7 @@ I enjoy researching and finding things out
 
 
 ## Check out my projects
-[Projects](https://github.com/nayaknishant656/nishant-projects)
+[Projects](https://drive.google.com/file/d/1r_qPO9HhnlTzh5Gr3CVS1kWnv2uB5fKL/view?usp=sharing)
 
 
 ## 📄 Research Paper (AI driven System Design Solution)
